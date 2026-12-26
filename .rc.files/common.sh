@@ -116,3 +116,6 @@ compress() {
 }
 
 export GTK_THEME="Adwaita:dark"
+
+# ? / ?? question helpers (bash, zsh, sh)
+[ -f "$HOME/dotfiles/.rc.files/ask.sh" ] && . "$HOME/dotfiles/.rc.files/ask.sh"

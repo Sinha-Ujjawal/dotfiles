@@ -40,3 +40,8 @@ signal=11
 label=Date:
 command=if [ "$BLOCK_BUTTON" -eq 1 ]; then (gnome-calendar 2>/dev/null &); fi; date '+%A, %Y-%m-%d %H:%M'
 interval=1
+
+[reboot]
+command=if [ -f /var/run/reboot-required ]; then grep -q "linux-image" /var/run/reboot-required.pkgs && echo "Reboot: KERNEL" || echo "Reboot: Required"; fi
+interval=60
+color=#FF5555

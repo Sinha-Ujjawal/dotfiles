@@ -1,0 +1,6 @@
+# Basic quality-of-life for fallback servers
+startup_message off
+defscrollback 50000
+term screen-256color
+# Bottom status bar showing window tabs (like tmux)
+hardstatus alwayslastline "%-Lw%{= BW}%50>%n%f* %t%{-}%+Lw%<"

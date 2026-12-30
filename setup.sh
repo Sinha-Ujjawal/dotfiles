@@ -153,6 +153,9 @@ confirm_and_link "$DOTFILES_DIR/.vim/colors" "$HOME/.vim/colors" true
 confirm_and_link "$DOTFILES_DIR/.vim/pack" "$HOME/.vim/pack" true
 confirm_and_link "$DOTFILES_DIR/.config/nvim" "$HOME/.config/nvim" true
 
+# Screen config
+confirm_and_link "$DOTFILES_DIR/.screenrc" "$HOME/.screenrc" true
+
 # Tmux config
 confirm_and_link "$DOTFILES_DIR/.tmux.conf" "$HOME/.tmux.conf" false
 confirm_and_link "$DOTFILES_DIR/.tmux" "$HOME/.tmux" true

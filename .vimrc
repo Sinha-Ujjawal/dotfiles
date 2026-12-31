@@ -606,6 +606,12 @@ endfunction
 " Map Ctrl+c in Visual mode to yank the selection to Mac
 vnoremap <silent> <C-c> "0y:call Yank(@0)<CR>
 
+" Enter in Visual mode yanks to the clipboard (mirrors tmux copy-mode-vi Enter)
+xnoremap <silent> <CR> "0y:call Yank(@0)<CR>
+
+" Space in Normal mode starts a Visual selection (like tmux copy-mode Space)
+nnoremap <Space> v
+
 " === vim.gitgutter ===
 let g:gitgutter_map_keys = 0
 set updatetime=100
